@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SEC Travel - Một hành trình – Hai miền ký ức</title>
+  <meta name="description" content="Tour 3N2Đ Tây Ninh - Long An. Núi Bà Đen, Tòa Thánh Cao Đài, Làng nổi Tân Lập, ẩm thực đặc sản."/>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-blue-50 to-white text-gray-800">
+
+  <!-- Header -->
+  <header class="text-center p-6">
+    <p class="text-sm text-gray-500 mb-1">SEC Travel</p>
+    <h1 class="text-5xl font-extrabold text-blue-800 mb-2">Một hành trình – Hai miền ký ức</h1>
+    <p class="text-lg text-gray-600">Tour 3N2Đ Khám phá Tây Ninh – Long An (2 – 3 triệu/người)</p>
+  </header>
+
+  <!-- Highlights (text only) -->
+  <section class="grid md:grid-cols-3 gap-6 px-6 mb-10">
+    <div class="rounded-2xl shadow-md bg-white p-4 text-center">
+      <h4 class="font-semibold text-lg">Núi Bà Đen</h4>
+      <p class="text-sm text-gray-500">Biểu tượng Tây Ninh, cáp treo và cảnh quan rộng lớn.</p>
+    </div>
+    <div class="rounded-2xl shadow-md bg-white p-4 text-center">
+      <h4 class="font-semibold text-lg">Tòa Thánh Cao Đài</h4>
+      <p class="text-sm text-gray-500">Kiến trúc độc đáo, linh thiêng.</p>
+    </div>
+    <div class="rounded-2xl shadow-md bg-white p-4 text-center">
+      <h4 class="font-semibold text-lg">Làng nổi Tân Lập</h4>
+      <p class="text-sm text-gray-500">Rừng tràm, cầu chữ X và trải nghiệm xuồng độc đáo.</p>
+    </div>
+  </section>
+
+  <!-- Timeline (text only, giữ dạng toggle) -->
+  <section class="space-y-6 px-6 mb-10">
+    <div class="rounded-2xl shadow bg-white p-6">
+      <button class="w-full text-left font-bold text-xl text-blue-800 mb-2 toggle-day">Ngày 1: Trảng Bàng – Núi Bà Đen – Tòa Thánh Cao Đài</button>
+      <ul class="list-disc list-inside text-gray-600 space-y-1 hidden">
+        <li>07:30 – Tham quan Núi Bà Đen, đi cáp treo, chùa Hang</li>
+        <li>11:30 – Ăn trưa đặc sản bánh canh Trảng Bàng</li>
+        <li>13:00 – Tham quan Tòa Thánh Cao Đài</li>
+        <li>18:00 – Ăn tối bò tơ, lẩu gà lá giang – dạo chợ đêm Tây Ninh</li>
+      </ul>
+    </div>
+    <div class="rounded-2xl shadow bg-white p-6">
+      <button class="w-full text-left font-bold text-xl text-blue-800 mb-2 toggle-day">Ngày 2: Tây Ninh – Làng nổi Tân Lập – Happyland</button>
+      <ul class="list-disc list-inside text-gray-600 space-y-1 hidden">
+        <li>07:30 – Khởi hành đi Long An (~3h)</li>
+        <li>11:00 – Tham quan Làng nổi Tân Lập (xuồng, cầu chữ X)</li>
+        <li>13:30 – Di chuyển đến Happyland, chụp ảnh, vui chơi</li>
+        <li>18:00 – Ăn tối lẩu mắm, cá lóc nướng trui – nghỉ đêm Long An</li>
+      </ul>
+    </div>
+    <div class="rounded-2xl shadow bg-white p-6">
+      <button class="w-full text-left font-bold text-xl text-blue-800 mb-2 toggle-day">Ngày 3: Long An – Trảng Bàng</button>
+      <ul class="list-disc list-inside text-gray-600 space-y-1 hidden">
+        <li>08:00 – Tham quan trang trại nông nghiệp công nghệ cao</li>
+        <li>11:00 – Ăn trưa ven sông Vàm Cỏ</li>
+        <li>13:00 – Mua đặc sản Long An: gạo, thanh long, rượu Gò Đen</li>
+        <li>14:00 – Khởi hành về Trảng Bàng, kết thúc tour</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <div class="max-w-xl mx-auto px-6 mb-10">
+    <div class="bg-white p-6 rounded-2xl shadow">
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">Đặt tour online</h2>
+      <form action="thankyou.html" method="GET" class="space-y-4">
+        <input type="text" name="name" placeholder="Họ và tên" required class="w-full border p-2 rounded">
+        <input type="tel" name="phone" placeholder="Số điện thoại" required class="w-full border p-2 rounded">
+        <input type="email" name="email" placeholder="Email" required class="w-full border p-2 rounded">
+        <input type="date" name="date" required class="w-full border p-2 rounded">
+        <input type="number" name="guests" min="1" placeholder="Số lượng khách" required class="w-full border p-2 rounded">
+        <textarea name="note" placeholder="Ghi chú thêm" class="w-full border p-2 rounded"></textarea>
+        <button type="submit" class="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-lg font-bold w-full">Đặt tour ngay</button>
+      </form>
+      <div class="mt-6 text-center">
+        <p class="text-lg font-semibold">Hotline: <a href="tel:0912345678" class="text-blue-700">0912 345 678</a></p>
+        <p class="text-sm">Hoặc email: <a href="mailto:luuhoanghamay@gmail.com" class="text-blue-700">luuhoanghamay@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Review -->
+  <section class="px-6 mb-10">
+    <div class="max-w-xl mx-auto bg-white p-6 rounded-2xl shadow">
+      <h2 class="text-2xl font-bold text-blue-800 mb-4">Đánh giá của bạn</h2>
+      <form id="reviewForm" class="space-y-4">
+        <input type="text" id="reviewName" placeholder="Tên của bạn" required class="w-full border p-2 rounded">
+        <select id="reviewRating" class="w-full border p-2 rounded" required>
+          <option value="">Chọn số sao</option>
+          <option value="5">★★★★★ - 5 sao</option>
+          <option value="4">★★★★☆ - 4 sao</option>
+          <option value="3">★★★☆☆ - 3 sao</option>
+          <option value="2">★★☆☆☆ - 2 sao</option>
+          <option value="1">★☆☆☆☆ - 1 sao</option>
+        </select>
+        <textarea id="reviewComment" placeholder="Bình luận của bạn" class="w-full border p-2 rounded"></textarea>
+        <button type="submit" class="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-lg font-bold">Gửi đánh giá</button>
+      </form>
+      <div id="reviewsList" class="mt-6 space-y-4"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center mt-6 p-4">
+    <p class="text-xs text-gray-400">sản phẩm của nhóm SEC</p>
+  </footer>
+
+  <!-- Chat quick -->
+  <div id="chatButton" class="fixed bottom-6 right-6 bg-blue-700 text-white p-4 rounded-full shadow cursor-pointer">💬</div>
+  <div id="chatBox" class="hidden fixed bottom-20 right-6 w-80 bg-white shadow-lg rounded-lg">
+    <div class="p-2 bg-blue-700 text-white rounded-t-lg">Chat nhanh</div>
+    <div id="chatMessages" class="p-2 h-48 overflow-y-auto text-sm"></div>
+    <div class="flex border-t">
+      <input id="chatInput" type="text" placeholder="Nhập tin nhắn..." class="flex-grow p-2 text-sm">
+      <button id="chatSend" class="p-2 bg-blue-700 text-white">Gửi</button>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script>
+    document.querySelectorAll(".toggle-day").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const ul = btn.nextElementSibling;
+        if (ul) ul.classList.toggle("hidden");
+      });
+    });
+    document.getElementById("chatButton").addEventListener("click", () => {
+      document.getElementById("chatBox").classList.toggle("hidden");
+    });
+    document.getElementById("chatSend").addEventListener("click", () => {
+      const input = document.getElementById("chatInput");
+      if (input.value.trim() !== "") {
+        const d = document.createElement("div");
+        d.textContent = "Bạn: " + input.value;
+        document.getElementById("chatMessages").appendChild(d);
+        input.value = "";
+      }
+    });
+    document.getElementById("reviewForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("reviewName").value;
+      const rating = document.getElementById("reviewRating").value || 0;
+      const comment = document.getElementById("reviewComment").value;
+      const el = document.createElement("div");
+      el.className = "p-2 border rounded";
+      el.innerHTML = `<strong>${name}</strong> - ${"★".repeat(rating)}<br>${comment}`;
+      document.getElementById("reviewsList").appendChild(el);
+      this.reset();
+    });
+  </script>
+</body>
+</html>
